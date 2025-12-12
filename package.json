@@ -26,17 +26,14 @@
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0",
     "react-intersection-observer": "^9.16.0",
-<<<<<<< HEAD
     "sass": "^1.86.3",
-    "typed.js": "^2.1.0"
-=======
+    "typed.js": "^2.1.0",
     "react-toastify": "^11.0.5",
     "react-tsparticles": "^2.12.0",
     "sass": "^1.86.3",
     "swiper": "^9.4.1",
     "three": "^0.175.0",
     "tsparticles": "^2.12.0"
->>>>>>> f93f301f10acc62c4b2b56c38f6fe20e92652965
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

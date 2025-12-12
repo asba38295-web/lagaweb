@@ -1,20 +1,20 @@
 import Image from "next/image";
 import Text from "@/app/Pag/Text/page"
 import React from 'react'
-import Skill from "@/app/Pag/Skill/page"
-//import List from "@/app/Pag/List/page"
-import Skile from "@/app/Pag/Skile/page"
-import Kalimat from "@/app/Pag/Kalimat/page"
-import Khadamat from "@/app/Pag/Khadamat/page"
-//import Projuct from "@/app/Projuct/page";
-//import { Contact } from "@/app/Contact/page"; 
-import Proj from "@/components/Proj/page"
+// import Skill from "@/app/Pag/Skill/page"
+// //import List from "@/app/Pag/List/page"
+// import Skile from "@/app/Pag/Skile/page"
+// import Kalimat from "@/app/Pag/Kalimat/page"
+// import Khadamat from "@/app/Pag/Khadamat/page"
+// //import Projuct from "@/app/Projuct/page";
+// //import { Contact } from "@/app/Contact/page"; 
+// import Proj from "@/components/Proj/page"
 import { Alfa_Slab_One, Averia_Serif_Libre, Merriweather } from 'next/font/google';
-import Contact from "./contact/page";
-import Link from "next/link";
-import Linke from "@/app/Linke/page";
-//import Projuct from "@/app/Projuct/page";
-import Aranas from "@/app/aranas/page";
+// import Contact from "./contact/page";
+// import Link from "next/link";
+// import Linke from "@/app/Linke/page";
+// //import Projuct from "@/app/Projuct/page";
+// import Aranas from "@/app/aranas/page";
 
 
 const alfaSlab = Alfa_Slab_One({ weight: '400', subsets: ['latin'] });
@@ -29,7 +29,7 @@ const merriweather = Merriweather({ weight: ['300', '400', '700', '900'], subset
 export default function Home() {
   return (
   <main>
-<Text/>
+{/* <Text/>
 <Skill />
 <Skile />
 <Kalimat />
@@ -37,7 +37,10 @@ export default function Home() {
 <Contact />
 <Linke />
 <Aranas/>
-<Proj />
+<Proj /> */}
+
+
+in devlopment 
 
 
 

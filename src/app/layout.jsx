@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Nav from "@/components/Nav/page"
-import Footr from "@/components/Footr/page";
+// import Nav from "@/components/Nav/page"
+// import Footr from "@/components/Footr/page";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,9 +24,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Nav />
+        {/* <Nav /> */}
         {children}
-<Footr />
+{/* <Footr /> */}
       </body>
     </html>
   );

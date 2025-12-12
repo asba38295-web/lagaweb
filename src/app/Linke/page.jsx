@@ -5,6 +5,57 @@ import FramerMagnetic from '@/components/framer';
 import Link from 'next/link';
 
 export default function Home() {
+  const socialLinks = [
+    {
+      href: "https://wa.chatfuel.com/ibrahim",
+      icon: "/icon/wts.png",
+      alt: "WhatsApp",
+      label: "WhatsApp"
+    },
+    {
+      href: "https://web.facebook.com/profile.php?id=61574078954901",
+      icon: "/icon/fb.png",
+      alt: "Facebook",
+      label: "Facebook"
+    },
+    {
+      href: "tel:+1234567890",
+      icon: "/icon/call.png",
+      alt: "Call",
+      label: "Call Us"
+    },
+    {
+      href: "mailto:contact@sochnmade.com",
+      icon: "/icon/email.png",
+      alt: "Email",
+      label: "Email"
+    }
+  ];
+
+  const teamMembers = [
+    {
+      href: "https://wa.chatfuel.com/ibrahim",
+      photo: "/icon/brahim.png",
+      alt: "Frontend Admin",
+      name: "Ibrahim",
+      role: "Frontend Developer"
+    },
+    {
+      href: "https://wa.chatfuel.com/youssf",
+      photo: "/icon/yosf.png",
+      alt: "Management",
+      name: "Youssef",
+      role: "Management"
+    },
+    {
+      photo: "/icon/adam.png",
+      alt: "Developer AI",
+      name: "Adam",
+      role: "Developer AI",
+      isSpecial: true
+    }
+  ];
+
   return (
     <main className={styles.main}>
       <div className={styles.header}>
@@ -14,81 +65,48 @@ export default function Home() {
       <section className={styles.socialSection}>
         <h2>Connect With Us</h2>
         <div className={styles.container}>
-          <GsapMagnetic>
-            <Link href="https://wa.chatfuel.com/ibrahim" className={styles.socialLink}>
-              <div className={styles.iconWrapper}>
-                <img className={styles.icon} src="/icon/wts.png" alt="WhatsApp" />
-                <span>WhatsApp</span>
-              </div>
-            </Link>
-          </GsapMagnetic>
-          
-          <GsapMagnetic>
-            <Link href="https://web.facebook.com/profile.php?id=61574078954901" className={styles.socialLink}>
-              <div className={styles.iconWrapper}>
-                <img className={styles.icon} src="/icon/fb.png" alt="Facebook" />
-                <span>Facebook</span>
-              </div>
-            </Link>
-          </GsapMagnetic>
-          
-          <GsapMagnetic>
-            <a href="tel:+1234567890" className={styles.socialLink}>
-              <div className={styles.iconWrapper}>
-                <img className={styles.icon} src="/icon/call.png" alt="Call" />
-                <span>Call Us</span>
-              </div>
-            </a>
-          </GsapMagnetic>
-
-          <GsapMagnetic>
-            <a href="mailto:contact@sochnmade.com" className={styles.socialLink}>
-              <div className={styles.iconWrapper}>
-                <img className={styles.icon} src="/icon/email.png" alt="Email" />
-                <span>Email</span>
-              </div>
-            </a>
-          </GsapMagnetic>
+          {socialLinks.map((link, index) => (
+            <GsapMagnetic key={index}>
+              <Link href={link.href} className={styles.socialLink}>
+                <div className={styles.iconWrapper}>
+                  <img className={styles.icon} src={link.icon} alt={link.alt} />
+                  <span>{link.label}</span>
+                </div>
+              </Link>
+            </GsapMagnetic>
+          ))}
         </div>
       </section>
       
       <section className={styles.teamSection}>
         <h2>Meet Our Team</h2>
         <div className={styles.container}>
-          <FramerMagnetic>
-            <Link href="https://wa.chatfuel.com/ibrahim" className={styles.teamCard}>
-              <img className={styles.teamPhoto} src="/icon/brahim.png" alt="Frontend Admin" />
-              <h3>Ibrahim</h3>
-              <p>Frontend Developer</p>
-            </Link>
-          </FramerMagnetic>
-          
-          <FramerMagnetic>
-            <Link href="https://wa.chatfuel.com/youssf" className={styles.teamCard}>
-              <img className={styles.teamPhoto} src="/icon/yosf.png" alt="Management" />
-              <h3>Youssef</h3>
-              <p>Management</p>
-            </Link>
-          </FramerMagnetic>
-          
-          <FramerMagnetic>
-<<<<<<< HEAD
-            <div className={styles.teamCard}>
-              <div className={styles.svgContainer}>
-                <svg viewBox="0 0 51.1 36.69">
-                  <path d="m26.22,36.56c-4.74,0-9.49,0-14.23,0-3.93,0-7.19-1.49-9.63-4.58-1.02-1.29-1.66-2.82-2.03-4.45-.28-1.25-.28-2.52-.29-3.78C.03,19.98,0,16.21,0,12.44c0-1.06,0-2.13.18-3.17.2-1.09.59-2.15,1.16-3.13C2.75,3.73,4.77,1.97,7.28.79c.85-.4,1.78-.61,2.74-.63,2.02-.04,4.04-.21,6.06-.14,7.73.27,15.47.02,23.2.14,1.97.03,3.89.43,5.62,1.33,2.23,1.16,3.98,2.81,4.91,5.25.52,1.36.76,2.72.93,4.16.56,4.65.3,9.32.27,13.98-.02,2.7-.92,5.16-2.63,7.27-1.73,2.15-3.95,3.62-6.68,4.08-1.8.31-3.64.39-5.47.43-3.34.06-6.68.02-10.02.02,0-.04,0-.07,0-.11Zm7.94-18.51c-4.62-2.62-9.12-5.17-13.62-7.71-.12-.07-.29-.07-.4-.1v16.33c4.78-2.84,9.41-5.56,14.03-8.52Z"/>
-                </svg>
-              </div>
-              <h3>YouTube</h3>
-              <p>Video Content</p>
-            </div>
-=======
-          <img 
-        className='w-[70px] h-[70px] rounded-[70px]'
-        src="icon/adam.png" alt="youdf" />
-        <h1 className='text-white text-[13px]'>Devlopper AI</h1>
->>>>>>> f93f301f10acc62c4b2b56c38f6fe20e92652965
-          </FramerMagnetic>
+          {teamMembers.map((member, index) => (
+            <FramerMagnetic key={index}>
+              {member.isSpecial ? (
+                <div className={styles.teamCard}>
+                  <div className={styles.svgContainer}>
+                    <svg viewBox="0 0 51.1 36.69">
+                      <path d="m26.22,36.56c-4.74,0-9.49,0-14.23,0-3.93,0-7.19-1.49-9.63-4.58-1.02-1.29-1.66-2.82-2.03-4.45-.28-1.25-.28-2.52-.29-3.78C.03,19.98,0,16.21,0,12.44c0-1.06,0-2.13.18-3.17.2-1.09.59-2.15,1.16-3.13C2.75,3.73,4.77,1.97,7.28.79c.85-.4,1.78-.61,2.74-.63,2.02-.04,4.04-.21,6.06-.14,7.73.27,15.47.02,23.2.14,1.97.03,3.89.43,5.62,1.33,2.23,1.16,3.98,2.81,4.91,5.25.52,1.36.76,2.72.93,4.16.56,4.65.3,9.32.27,13.98-.02,2.7-.92,5.16-2.63,7.27-1.73,2.15-3.95,3.62-6.68,4.08-1.8.31-3.64.39-5.47.43-3.34.06-6.68.02-10.02.02,0-.04,0-.07,0-.11Zm7.94-18.51c-4.62-2.62-9.12-5.17-13.62-7.71-.12-.07-.29-.07-.4-.1v16.33c4.78-2.84,9.41-5.56,14.03-8.52Z"/>
+                    </svg>
+                  </div>
+                  <img 
+                    className={styles.specialPhoto}
+                    src={member.photo} 
+                    alt={member.alt} 
+                  />
+                  <h3>{member.name}</h3>
+                  <p>{member.role}</p>
+                </div>
+              ) : (
+                <Link href={member.href} className={styles.teamCard}>
+                  <img className={styles.teamPhoto} src={member.photo} alt={member.alt} />
+                  <h3>{member.name}</h3>
+                  <p>{member.role}</p>
+                </Link>
+              )}
+            </FramerMagnetic>
+          ))}
 
           <FramerMagnetic>
             <div className={styles.teamCard}>
@@ -101,28 +119,23 @@ export default function Home() {
               <p>Social Media</p>
             </div>
           </FramerMagnetic>
-<<<<<<< HEAD
         </div>
       </section>
+
+      <div className={styles.videoContainer}>
+        <video
+          className={styles.video}
+          src="/proji/vid.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+      </div>
 
       <footer className={styles.footer}>
         <p>© 2025 Sochn Made. All rights reserved.</p>
       </footer>
-=======
-
-          
-       
-      </div>
-      <video
-  className="rounded-[40px] w-[800px] h-[800px]"
-  src="/proji/vid.mp4"
-  autoPlay
-  muted
-  loop
-  playsInline
-></video>
-
->>>>>>> f93f301f10acc62c4b2b56c38f6fe20e92652965
     </main>
   );
 }
